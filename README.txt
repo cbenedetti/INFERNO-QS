@@ -1,19 +1,3 @@
-*** Copyright Notice ***
-
-INtegrated Fluid & paRticles simulatioN cOde (INF&RNO) Copyright (c) 2026,
-The Regents of the University of California, through Lawrence Berkeley National Laboratory (subject to receipt of any required approvals from the U.S. Dept. of Energy). All rights reserved.
-
-If you have questions about your rights to use or distribute this software,
-please contact Berkeley Lab's Intellectual Property Office at
-IPO@lbl.gov.
-
-NOTICE.  This Software was developed under funding from the U.S. Department
-of Energy and the U.S. Government consequently retains certain rights.  As
-such, the U.S. Government has been granted for itself and others acting on
-its behalf a paid-up, nonexclusive, irrevocable, worldwide license in the
-Software to reproduce, distribute copies to the public, prepare derivative 
-works, and perform publicly and display publicly, and to permit others to do so.
-
 ================================================================================
                   LASER-DRIVEN PLASMA WAKEFIELD ACCELERATION
 ================================================================================
@@ -167,7 +151,8 @@ OUTPUT FILES
   a0_max             Peak normalized vector potential vs. propagation distance [ASCII]
   laserEnergy       Laser energy (noramalized to the initial value) vs. propagation distance [ASCII]
   fieldData           Dump of all field data on the wakefield grid at snapshot steps [BINARY] 
-  laserData          Dump of laser envelope data on the laser grid at snapshot steps [BINARY] (This files is present only if the laser and wakefield grids are different) 
+  laserData          Dump of laser envelope data on the laser grid at snapshot steps [BINARY]    (This files is present only
+                           if the laser and wakefield grids are different) 
   cutEz                 Lineout of the longitudinal electric field Ez on axis (normalized to E0)  at snapshot steps [ASCII]
   bunch               Dump of the full beam phase space at snapshot steps [ASCII]
 
@@ -182,8 +167,10 @@ OUTPUT FILES
   ux, uy, uz -->   particle momenta (normalized to m_ec)
   qq --> 4*\pi*kp*r_c*N_macro (r_c is the classical electron radius, N_macro is the weight of thre macroparticle)
   mm --> mass of the species being modeled (normalized to m_e)
-  flag_active --> 1 (YES) if the particles is active (i.e., evolved), or 0 (NO) if the particles is no longer active (e.g., if the particle left the computational box)
-  flag_selfConsistent --> 1 (YES) if the particles is contirbuting to the bunch-induced wake, or 0 (NO) if the particle is passive (i.e., only experiencing the wake)
+  flag_active --> 1 (YES) if the particles is active (i.e., evolved), or 0 (NO) if the particles is no longer active (e.g.,
+                            if the particle has left the computational box)
+  flag_selfConsistent --> 1 (YES) if the particles is contirbuting to the bunch-induced wake, or 0 (NO) if the particle
+                                         is passive (i.e., only experiencing the wake)
 
 
 --------------------------------------------------------------------------------
