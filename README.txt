@@ -5,7 +5,8 @@
 OVERVIEW
 --------
 This code simulates the propagation of a laser pulse through a plasma channel
-using the quasi-static module of the INF&RNO particle-in-cell (PIC) code.
+using the PIC  quasi-static module of the INF&RNO particle-in-cell (PIC) code.
+
 The wakefield equations are solved self-consistently with the laser envelope evolution.
 An externally injected Gaussian electron bunch is tracked through the plasma wake.
 
@@ -88,7 +89,7 @@ PHYSICS
   which initializes the bunch with prescribed position, size, emittance, and energy.
 
 --------------------------------------------------------------------------------
-KEY PARAMETERS (the numerical values provided are the ones in the current main.c_
+KEY PARAMETERS (the numerical values provided are the ones in the current main.c)
 --------------------------------------------------------------------------------
 
   Quasi-Static Solver

@@ -115,7 +115,6 @@ in binary and source code form.
 // SETTINGS
 #define NO_IMPROVED_ENVELOPE_SOLVER
 #define _QUADRATIC_SHAPE_FUNCTION_
-#define PIC
 // --------
 
 #ifndef NO_IMPROVED_ENVELOPE_SOLVER
